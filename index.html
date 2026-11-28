@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiffan Gulamamodo — Software Engineer</title>
+<meta name="description" content="Portfolio of Shiffan Gulamamodo, a First-Class Software Engineering graduate (BSc, De Montfort University) building mobile, web, and IoT applications with Kotlin, Java, Python, PHP and C#.">
+
+<meta property="og:title" content="Shiffan Gulamamodo — Software Engineer">
+<meta property="og:description" content="First-Class Software Engineering graduate building mobile, web and IoT applications.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shiffan-gulamamodo.github.io/Portfolio/">
+<meta property="og:image" content="https://shiffan-gulamamodo.github.io/Portfolio/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<script>
+  (function(){
+    try{
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    }catch(e){}
+  })();
+</script>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230F0F12'/%3E%3Ctext x='50' y='66' font-family='monospace' font-weight='700' font-size='44' fill='%23BB2649' text-anchor='middle'%3ESG%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo"><span class="dot">&lt;/&gt;</span> Shiffan <span class="last">Gulamamodo</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.7A8.5 8.5 0 0 1 9.3 3.5a.5.5 0 0 0-.6-.7A10 10 0 1 0 21.2 15.3a.5.5 0 0 0-.7-.6Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2M12 19.5v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2.5 12h2M19.5 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+      </button>
+      <a class="icon-btn" href="https://github.com/Shiffan-Gulamamodo" target="_blank" rel="noopener" aria-label="GitHub profile">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.19 1.18a11 11 0 0 1 5.8 0c2.22-1.49 3.19-1.18 3.19-1.18.62 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .3.2.67.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+      </a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/shiffan-g-b98a29276/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg>
+      </a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- ============================ HERO ============================ -->
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="status-badge"><span class="blip"></span> GRADUATED 2026</span>
+        <h1>Shiffan<br><span class="accent">Gulamamodo</span></h1>
+        <p class="hero-tagline">
+          <strong>Software Engineering graduate</strong> from De Montfort University (First-Class Honours, 88%).
+          I build Android, web and embedded projects, from a Firebase-backed shopping app to an RFID door lock.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            View Projects
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+        <div class="hero-links">
+          <a href="mailto:shiffangulamamodo@gmail.com">shiffangulamamodo@gmail.com</a>
+          <span class="bp-dim" style="color:var(--mist-dim)">·</span>
+          <a href="https://github.com/Shiffan-Gulamamodo" target="_blank" rel="noopener">github.com/Shiffan-Gulamamodo</a>
+        </div>
+      </div>
+
+      <!-- Signature element: build-log terminal panel -->
+      <div class="build-panel" aria-label="Build summary">
+        <div class="build-panel-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="title">build.log</span>
+        </div>
+        <div class="build-panel-body">
+          <div class="ln"><span class="bp-tag">$</span> compile --profile <span class="bp-paper">Shiffan Gulamamodo</span></div>
+          <div class="ln"><span class="bp-dim">→ resolving degree</span> <span class="bp-paper">BSc Software Engineering</span></div>
+          <div class="ln"><span class="bp-dim">→ classification</span> <span class="bp-ok">First-Class · 88% ✓</span></div>
+          <div class="ln"><span class="bp-dim">→ institution</span> <span class="bp-paper">De Montfort University</span></div>
+          <div class="ln"><span class="bp-dim">→ stack</span> <span class="bp-paper">Kotlin · Java · Python · Scala · PHP · C#</span></div>
+          <div class="ln"><span class="bp-dim">→ modules linked</span> <span class="bp-paper">8 public repositories</span></div>
+          <div class="ln"><span class="bp-dim">→ categories</span> <span class="bp-paper">Mobile · Web · Systems &amp; IoT · Desktop</span></div>
+          <div class="ln"><span class="bp-dim">→ location</span> <span class="bp-paper">Leicester, UK</span></div>
+          <div class="ln"><span class="bp-ok">Build succeeded.</span> <span class="bp-dim">Ready for deployment.</span><span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================ ABOUT ============================ -->
+  <section id="about">
+    <div class="wrap">
+      <div class="eyebrow">01 — About</div>
+      <div class="about-grid reveal">
+        <p class="about-lead">Software engineering graduate from Leicester. First-Class, 88%. I mostly build Android apps, and I'll pick up whatever the job needs.</p>
+        <div class="about-body">
+          <p>I graduated from <strong>De Montfort University</strong> in September 2026 with a First-Class BSc (Hons) in Software Engineering. Over three years I built Android apps with Kotlin and Firebase, web projects in PHP and ASP.NET, and an RFID door lock on Arduino.</p>
+          <p>Alongside the degree I've worked in customer-facing jobs. I tested a Salesforce platform as a UAT tester at Autoglass, and I'm now a Customer Renewals Advisor at Hastings Direct. Both mean working to targets and explaining things clearly to people.</p>
+          <p>I'm looking for a <strong>graduate scheme or an entry-level software, IT or tech role</strong> where I can learn from a good team.</p>
+          <div class="stat-row">
+            <div class="stat"><span class="num">88%</span><span class="label">Overall, First-Class</span></div>
+            <div class="stat"><span class="num">8</span><span class="label">Public repositories</span></div>
+            <div class="stat"><span class="num">6</span><span class="label">Languages shipped in</span></div>
+          </div>
+          <div class="meta-row">
+            <div class="meta-item"><span class="meta-label">Location</span><span class="meta-value">Leicester, UK</span></div>
+            <div class="meta-item"><span class="meta-label">Email</span><span class="meta-value">shiffangulamamodo@gmail.com</span></div>
+            <div class="meta-item"><span class="meta-label">Education</span><span class="meta-value">BSc (Hons) Software Engineering</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ SKILLS ============================ -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="eyebrow">02 — Skills</div>
+      <h2 class="section-title reveal">What I build with</h2>
+      <p class="section-sub reveal">Languages and tools I've used across my degree and personal projects.</p>
+      <div class="skills-grid reveal">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>Kotlin</span><span>Java</span><span>Python</span><span>Scala</span><span>PHP</span><span>SQL</span><span>C#</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Web</h3>
+          <div class="skill-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>ASP.NET</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Mobile</h3>
+          <div class="skill-tags">
+            <span>Android Studio</span><span>XML</span><span>Firebase Auth</span><span>Firestore</span><span>MVVM</span><span>MVC</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span>Firestore</span><span>SQLite</span><span>MariaDB</span><span>Oracle SQL</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Tools &amp; Version Control</h3>
+          <div class="skill-tags">
+            <span>Git</span><span>GitHub</span><span>IntelliJ IDEA</span><span>Eclipse</span><span>VS Code</span><span>Visual Studio</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Methodologies</h3>
+          <div class="skill-tags">
+            <span>Agile / Scrum</span><span>Waterfall</span><span>SDLC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ PROJECTS ============================ -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="eyebrow">03 — Projects</div>
+      <h2 class="section-title reveal">Projects</h2>
+      <p class="section-sub reveal">Projects from my degree. The code for each is on GitHub.</p>
+
+      <!-- Featured -->
+      <div class="featured-grid reveal">
+
+        <!-- SelectSmart — featured -->
+        <article class="project-card" data-cat="mobile">
+          <div class="chrome mobile">
+            <div class="notch"></div>
+            <div class="chrome-actions">
+              <a class="chrome-action" href="https://github.com/Shiffan-Gulamamodo/SelectSmart_Mobile_Application-Final-Year-Project" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.19 1.18a11 11 0 0 1 5.8 0c2.22-1.49 3.19-1.18 3.19-1.18.62 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .3.2.67.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                Source Code
+              </a>
+            </div>
+          </div>
+          <div class="gallery" aria-label="SelectSmart app screenshots">
+            <div class="phone-frame"><img src="assets/selectsmart/154021.png" alt="SelectSmart home screen showing product categories" loading="lazy"></div>
+            <div class="phone-frame"><img src="assets/selectsmart/154051.png" alt="SelectSmart product listing with search and filters" loading="lazy"></div>
+            <div class="phone-frame"><img src="assets/selectsmart/154159.png" alt="SelectSmart product detail and comparison view" loading="lazy"></div>
+            <div class="phone-frame"><img src="assets/selectsmart/154234.png" alt="SelectSmart recommendation feed" loading="lazy"></div>
+            <div class="phone-frame"><img src="assets/selectsmart/154306.png" alt="SelectSmart shopping cart and checkout" loading="lazy"></div>
+            <div class="phone-frame"><img src="assets/selectsmart/154409.png" alt="SelectSmart order history and profile" loading="lazy"></div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3 class="project-title">SelectSmart</h3>
+              <div class="project-flags">
+                <span class="project-flag">Featured Project</span>
+                <span class="project-flag">Final Year Project</span>
+              </div>
+            </div>
+            <p class="project-desc">An Android decision-support app that helps people make informed tech purchasing decisions. <strong>Adaptive recommendations</strong> learn from browsing, search and purchase history; users can compare products side by side and carry them through cart, checkout and order tracking. Built solo, end to end, on <strong>MVVM</strong> with Firestore, and delivered iteratively using Agile.</p>
+            <div class="project-tags">
+              <span>Kotlin</span><span>Firebase Auth</span><span>Firestore</span><span>MVVM</span><span>XML</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="section-sub reveal" style="margin-top:52px;">The rest of the stack — filter by category or scroll them all.</p>
+
+      <div class="filter-row reveal" id="filterRow">
+        <button class="filter-pill active" data-filter="all">All</button>
+        <button class="filter-pill" data-filter="mobile">Mobile</button>
+        <button class="filter-pill" data-filter="web">Web</button>
+        <button class="filter-pill" data-filter="systems">Systems &amp; IoT</button>
+        <button class="filter-pill" data-filter="desktop">Desktop &amp; Games</button>
+      </div>
+
+      <div class="project-grid reveal" id="projectGrid">
+
+        <!-- IoT / RFID -->
+        <article class="project-card" data-cat="systems">
+          <div class="chrome systems"><div class="trace"><span></span><i></i><span></span><i></i><span></span></div><span class="chrome-label">Arduino · ESP8266</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 class="project-title">Smart Door Security System</h3></div>
+            <p class="project-desc">An IoT access-control unit combining <strong>RFID authentication</strong> with keypad PIN verification on Arduino and ESP8266. Wired up the reader, servo lock, LEDs and buzzer myself, with alarm logic for failed attempts — tested in both hardware and Wokwi simulation.</p>
+            <div class="project-tags"><span>Arduino</span><span>ESP8266</span><span>RFID</span><span>C++</span></div>
+            <a class="project-link" href="https://github.com/Shiffan-Gulamamodo/IoT-Smart-Door-Security-System" target="_blank" rel="noopener">
+              View repository
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Moonbrew Cafe -->
+        <article class="project-card" data-cat="mobile">
+          <div class="chrome mobile"><div class="notch"></div><span class="chrome-label">Android · Kotlin</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 class="project-title">Moonbrew Café</h3></div>
+            <p class="project-desc">An Android café ordering app: customers register, browse the menu, manage a cart, place orders and leave feedback, all backed by <strong>Firebase Authentication</strong> and Firestore. Structured on MVC to keep the ordering flow easy to extend.</p>
+            <div class="project-tags"><span>Kotlin</span><span>Firebase</span><span>MVC</span><span>XML</span></div>
+            <a class="project-link" href="https://github.com/Shiffan-Gulamamodo/Moonbrew_Cafe_Mobile_Application" target="_blank" rel="noopener">
+              View repository
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Student Course Hub -->
+        <article class="project-card" data-cat="web">
+          <div class="chrome web"><div class="dots"><span></span><span></span><span></span></div><div class="barline"></div></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3 class="project-title">Student Course Hub</h3>
+              <span class="project-flag">Team Project</span>
+            </div>
+            <p class="project-desc">A student-facing course management site built with a university team. I owned the home page, login/registration, course listings and search, and wired up the <strong>PHP/SQL</strong> layer storing user and course data.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>SQL</span></div>
+            <a class="project-link" href="https://github.com/web-development-DMU/web-project-ace-coders" target="_blank" rel="noopener">
+              View repository
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- E-commerce -->
+        <article class="project-card" data-cat="web">
+          <div class="chrome web"><div class="dots"><span></span><span></span><span></span></div><div class="barline"></div></div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3 class="project-title">E-Commerce System</h3>
+              <div class="project-flags">
+                <span class="project-flag">Team Project</span>
+                <span class="project-flag">Scrum Master</span>
+              </div>
+            </div>
+            <p class="project-desc">A university team build using <strong>ASP.NET Web Forms</strong>, C# and SQL Server for customer, product and order management. I built the customer-facing account and shopping features, and ran the team's <strong>Agile ceremonies as Scrum Master</strong> through the whole SDLC.</p>
+            <div class="project-tags"><span>ASP.NET</span><span>C#</span><span>SQL Server</span></div>
+            <a class="project-link" href="https://github.com/Shiffan-Gulamamodo/E-commerce_Web_System" target="_blank" rel="noopener">
+              View repository
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Module Chooser -->
+        <article class="project-card" data-cat="desktop">
+          <div class="chrome desktop"><div class="dots"><span></span><span></span><span></span></div><span class="chrome-label">Java · Eclipse</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 class="project-title">Module Chooser GUI</h3></div>
+            <p class="project-desc">A Java desktop tool that lets students build a profile, pick compulsory and optional modules for their course, reserve a place and manage their choices — coursework focused on clean object-oriented design.</p>
+            <div class="project-tags"><span>Java</span><span>Swing</span><span>OOP</span></div>
+            <a class="project-link" href="https://github.com/Shiffan-Gulamamodo/Module-Chooser-GUI" target="_blank" rel="noopener">
+              View repository
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Coin Collector -->
+        <article class="project-card" data-cat="desktop">
+          <div class="chrome desktop"><div class="dots"><span></span><span></span><span></span></div><span class="chrome-label">Scala</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 class="project-title">Coin Collector</h3></div>
+            <p class="project-desc">An object-oriented game built in Scala for a first-year coursework module — turn-based mechanics, game state modelling, and unit-tested core logic.</p>
+            <div class="project-tags"><span>Scala</span><span>OOP</span></div>
+            <a class="project-link" href="https://github.com/Shiffan-Gulamamodo?tab=repositories" target="_blank" rel="noopener">
+              View repository
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Currency Converter -->
+        <article class="project-card" data-cat="desktop">
+          <div class="chrome desktop"><div class="dots"><span></span><span></span><span></span></div><span class="chrome-label">Python · Tkinter</span></div>
+          <div class="project-body">
+            <div class="project-top"><h3 class="project-title">Currency Converter</h3></div>
+            <p class="project-desc">A Tkinter desktop app that converts GBP into multiple currencies through an interactive GUI, with input validation and live calculation logic.</p>
+            <div class="project-tags"><span>Python</span><span>Tkinter</span></div>
+            <a class="project-link" href="https://github.com/Shiffan-Gulamamodo/Currency-Converter-Python" target="_blank" rel="noopener">
+              View repository
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================ EDUCATION ============================ -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="eyebrow">04 — Experience</div>
+      <h2 class="section-title reveal">Work experience</h2>
+      <p class="section-sub reveal">Customer-facing and testing roles alongside and after my degree.</p>
+      <div class="timeline reveal">
+        <div class="job">
+          <div class="job-head"><h3>Customer Renewals Advisor</h3><span class="project-flag">Present</span></div>
+          <div class="job-org">Hastings Direct</div>
+          <ul><li>Support customers coming to the end of their policy who want to discuss their renewal.</li><li>Listen to their queries and fact-find to understand changes to their policy details and circumstances.</li><li>Use training and internal systems to offer the most suitable product and price for their upcoming insurance needs.</li><li>Explain products, quotes and policy details accurately first time so customers understand what they are buying.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>UAT Software Tester</h3></div>
+          <div class="job-org">Autoglass (via Tate Recruitment)</div>
+          <ul><li>Ran UAT test scripts in JIRA and ALM Client Launcher to test a new Salesforce platform ahead of its October launch.</li><li>Tested user stories across multiple personas, following structured scripts accurately and at pace.</li><li>Identified, recorded and reported defects, and supported re-testing once they were fixed.</li><li>Worked to daily testing targets in a fast-paced cycle as part of Belron's Project Horizon transformation programme.</li></ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>Part-Time Waiter</h3></div>
+          <div class="job-org">Bawarchi's Kitchen &amp; Sports Lounge</div>
+          <ul><li>Gave customers a professional service in a fast-paced environment, communicating clearly with customers and colleagues.</li><li>Handled orders, table bookings, payments and customer enquiries.</li><li>Worked with the team to keep service running smoothly during busy periods.</li></ul>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="eyebrow">05 — Education</div>
+      <h2 class="section-title reveal">Grades &amp; Modules</h2>
+      <p class="section-sub reveal">Graduated September 2026 with First-Class Honours, 88% overall.</p>
+
+      <div class="edu-block reveal">
+        <div class="edu-head">
+          <h3>De Montfort University</h3>
+          <span class="edu-meta">First-Class Honours · 88%</span>
+        </div>
+        <p class="edu-sub">BSc (Hons) Software Engineering · Oct 2023 – Sep 2026 · Overall: First-Class, 88%</p>
+        <table class="transcript"><thead><tr><th>Module</th><th class="credits">Credits</th><th class="grade">Result</th></tr></thead><tbody><tr><td class="module">Mobile App Development &amp; Big Data</td><td class="credits">30</td><td class="grade">96%</td></tr><tr><td class="module">Database Design and Implementation</td><td class="credits">30</td><td class="grade">95%</td></tr><tr><td class="module">Software Engineering Team Project</td><td class="credits">30</td><td class="grade">93%</td></tr><tr><td class="module">Data Structures and Algorithms</td><td class="credits">30</td><td class="grade">91%</td></tr><tr><td class="module">Computer Programming</td><td class="credits">30</td><td class="grade">90%</td></tr><tr><td class="module">Development Project</td><td class="credits">30</td><td class="grade">89%</td></tr><tr><td class="module">Software Development: Methods &amp; Standards</td><td class="credits">30</td><td class="grade">88%</td></tr><tr><td class="module">Fundamental Concepts of Computer Science</td><td class="credits">30</td><td class="grade">81%</td></tr><tr><td class="module">OO Design and Development</td><td class="credits">30</td><td class="grade">80%</td></tr><tr><td class="module">Embedded Systems and IoT</td><td class="credits">30</td><td class="grade">74%</td></tr></tbody></table>
+      </div>
+
+      <div class="edu-other reveal">
+        <div class="edu-card">
+          <h4>WQE College</h4>
+          <p>BTEC Level 3 ICT National Diploma — Distinction, Distinction (2021–2023)</p>
+        </div>
+        <div class="edu-card">
+          <h4>WQE College</h4>
+          <p>Health &amp; Social Care, OCR Cambridge Technical Level 3 — Merit (2021–2023)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CERTIFICATIONS ============================ -->
+  <section id="certifications">
+    <div class="wrap">
+      <div class="eyebrow">06 — Certifications</div>
+      <h2 class="section-title reveal">Courses &amp; certificates</h2>
+      <p class="section-sub reveal">Self-directed learning alongside the degree.</p>
+
+      <div class="cert-grid reveal">
+        <div class="cert-card"><div class="cert-top"><div class="cert-badge">JV</div><span class="cert-date">Sep 2026</span></div><h4>Java Foundations Professional Certificate by JetBrains</h4><span class="cert-issuer">LinkedIn Learning</span><div class="cert-skills"><span>Java</span><span>Data Structures</span><span>OOP</span></div></div>
+        <div class="cert-card"><div class="cert-top"><div class="cert-badge">ZD</div><span class="cert-date">Sep 2026</span></div><h4>Zendesk Customer Service Professional Certificate</h4><span class="cert-issuer">LinkedIn Learning</span><div class="cert-skills"><span>Customer Service</span><span>Troubleshooting</span></div></div>
+        <div class="cert-card">
+          <div class="cert-top"><div class="cert-badge">AT</div><span class="cert-date">Jun 2026</span></div>
+          <h4>Atlassian Agile Project Management Professional Certificate</h4>
+          <span class="cert-issuer">LinkedIn Learning</span>
+          <div class="cert-skills"><span>Jira</span><span>Agile Methodologies</span></div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-top"><div class="cert-badge">DK</div><span class="cert-date">Jun 2026</span></div>
+          <h4>Docker Foundations Professional Certificate</h4>
+          <span class="cert-issuer">LinkedIn Learning</span>
+          <div class="cert-skills"><span>Containerization</span><span>Docker</span></div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-top"><div class="cert-badge">KT</div><span class="cert-date">Jun 2026</span></div>
+          <h4>Kotlin Professional Certificate by JetBrains</h4>
+          <span class="cert-issuer">LinkedIn Learning</span>
+          <div class="cert-skills"><span>Kotlin</span><span>Cross-platform</span></div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-top"><div class="cert-badge">AZ</div><span class="cert-date">Jun 2026</span></div>
+          <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
+          <span class="cert-issuer">LinkedIn Learning / Microsoft Press</span>
+          <div class="cert-skills"><span>Azure</span><span>Data Governance</span></div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-top"><div class="cert-badge">WD</div><span class="cert-date">Sep 2024</span></div>
+          <h4>Introduction to Web Design and Development</h4>
+          <span class="cert-issuer">LinkedIn Learning</span>
+          <div class="cert-skills"><span>Web Design</span><span>HTML</span></div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-top"><div class="cert-badge">HT</div><span class="cert-date">Sep 2025</span></div>
+          <h4>HTML Essential Training (2020)</h4>
+          <span class="cert-issuer">LinkedIn Learning</span>
+          <div class="cert-skills"><span>HTML</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================ CONTACT ============================ -->
+  <section id="contact" class="contact-section">
+    <div class="wrap">
+      <div class="eyebrow">07 — Contact</div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </div>
+        <h2 class="contact-title">Let's <span class="accent">Connect!</span></h2>
+        <p class="contact-sub">I'm looking for graduate scheme and entry-level software, IT or tech roles. If you want to talk about an opportunity or ask about a project, send me a message.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:shiffangulamamodo@gmail.com">
+            <span class="link-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <span class="link-text"><span class="link-label">Email</span><span class="link-value">shiffangulamamodo@gmail.com</span></span>
+          </a>
+          <a class="contact-link" href="https://github.com/Shiffan-Gulamamodo" target="_blank" rel="noopener">
+            <span class="link-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.19 1.18a11 11 0 0 1 5.8 0c2.22-1.49 3.19-1.18 3.19-1.18.62 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .3.2.67.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></span>
+            <span class="link-text"><span class="link-label">GitHub</span><span class="link-value">Shiffan-Gulamamodo</span></span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/in/shiffan-g-b98a29276/" target="_blank" rel="noopener">
+            <span class="link-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45Z"/></svg></span>
+            <span class="link-text"><span class="link-label">LinkedIn</span><span class="link-value">Shiffan G</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>&copy; 2026 Shiffan Gulamamodo. All Rights Reserved. Built with HTML, CSS &amp; JavaScript.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
